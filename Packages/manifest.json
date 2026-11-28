@@ -6,6 +6,10 @@
     "com.unity.inputsystem": "1.20.1",
     "com.unity.render-pipelines.universal": "17.6.0",
     "com.unity.ugui": "2.6.0",
+    "com.unity.xr.arfoundation": "6.6.2",
+    "com.unity.xr.openxr": "1.18.0",
+    "jp.keijiro.klak.ndi": "2.1.6",
+    "net.xpixels.reality-roost": "https://github.com/Izzy129/reality-roost.git?path=/Packages/net.xpixels.reality-roost#haptic-floor-sdk",
     "com.unity.modules.accessibility": "1.0.0",
     "com.unity.modules.adaptiveperformance": "1.0.0",
     "com.unity.modules.ai": "1.0.0",
@@ -42,5 +46,14 @@
     "com.unity.modules.video": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
     "com.unity.modules.xr": "1.0.0"
-  }
+  },
+  "scopedRegistries": [
+    {
+      "name": "Keijiro",
+      "url": "https://registry.npmjs.com",
+      "scopes": [
+        "jp.keijiro"
+      ]
+    }
+  ]
 }

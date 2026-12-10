@@ -830,6 +830,7 @@ GameObject:
   - component: {fileID: 925520822}
   - component: {fileID: 925520821}
   - component: {fileID: 925520825}
+  - component: {fileID: 925520826}
   m_Layer: 0
   m_Name: Projector Camera
   m_TagString: Untagged
@@ -900,7 +901,7 @@ Camera:
   serializedVersion: 2
   m_ClearFlags: 2
   m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
-  m_projectionMatrixMode: 1
+  m_projectionMatrixMode: 0
   m_GateFitMode: 2
   m_FOVAxisMode: 0
   m_Iso: 200
@@ -973,6 +974,25 @@ MonoBehaviour:
   _sourceCamera: {fileID: 0}
   _sourceTexture: {fileID: 8400000, guid: 9157866b5442ac34e8296908445be891, type: 2}
   _resources: {fileID: 11400000, guid: 69304b86950074db7ba8caba75214004, type: 2}
+--- !u!114 &925520826
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 925520820}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dd0834cd476649f6a23818388fad2ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CalibratedProjectorProjection
+  profile: {fileID: 0}
+  useSharedProfile: 1
+  useLegacyIntrinsics: 0
+  referenceSize: {x: 3840, y: 2160}
+  focalPixels: {x: 3000, y: 3000}
+  principalPixels: {x: 1919.5, y: 1079.5}
+  skewPixels: 0
 --- !u!1001 &941036079
 PrefabInstance:
   m_ObjectHideFlags: 0
